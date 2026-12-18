@@ -3,10 +3,6 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-#  <a href="https://github.com/sandipanpaul06/PULSe">
-#    <img src="images/fau_logo.png" alt="Logo" width="80" height="80">
-#  </a>
-
   <h3 align="center">PULSe2 Documentation</h3>
 
   <p align="center">
